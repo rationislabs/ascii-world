@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASCII world</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #000; color: #f2e6c9; font: 16px/1.5 ui-monospace, "DejaVu Sans Mono", monospace; }
+  canvas { display: block; }
+  #intro { position: fixed; inset: 0; display: grid; place-content: center; text-align: center; background: rgb(0 0 0 / 0.55); cursor: pointer; }
+  #intro[hidden] { display: none; }
+  h1 { font-size: clamp(2rem, 6vw, 4rem); font-weight: 700; margin: 0 0 1rem; color: #ffc070; }
+  kbd { border: 1px solid #f2e6c9; padding: 0 0.35em; }
+  #caption { position: fixed; left: 0; right: 0; bottom: 9vh; text-align: center; opacity: 0; transition: opacity 0.8s; pointer-events: none; }
+  #caption.shown { opacity: 1; }
+  #caption p { display: inline-block; margin: 0; padding: 0.4em 1em; background: #000; font-size: clamp(1.1rem, 2.4vw, 1.7rem); color: #ffd890; }
+  #caption small { display: block; color: #9a917f; font-size: 0.55em; margin-top: 0.3em; }
+</style>
+</head>
+<body>
+<div id="intro">
+  <h1>ASCII world</h1>
+  <p>Click to walk. <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrows to move, mouse to look, <kbd>Shift</kbd> to run.<br>
+    <kbd>+</kbd> and <kbd>-</kbd> change the size of the characters. <kbd>Esc</kbd> lets go of the mouse.</p>
+  <p>Find the three standing stones.</p>
+</div>
+<div id="caption" aria-live="polite"><p><span></span><small>Miyamoto Musashi, 1645</small></p></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
